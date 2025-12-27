@@ -1,0 +1,205 @@
+.pump-control {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pump-control-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.pump-selector {
+  display: flex;
+  gap: 8px;
+}
+
+.pump-selector button {
+  padding: 8px 16px;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.pump-selector button:hover {
+  background: #f0f0f0;
+}
+
+.pump-selector button.active {
+  background: #667eea;
+  color: white;
+}
+
+.pump-control-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.pump-status-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.status-indicator {
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.status-indicator.idle {
+  background: #e0e0e0;
+  color: #666;
+}
+
+.status-indicator.authorized {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.status-indicator.dispensing {
+  background: #e8f5e9;
+  color: #2e7d32;
+  animation: pulse 2s infinite;
+}
+
+.status-indicator.completed {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.fuel-selection,
+.price-input {
+  margin-bottom: 20px;
+}
+
+.fuel-selection label,
+.price-input label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #666;
+}
+
+.fuel-selection select,
+.price-input input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.dispensing-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.litres-display,
+.amount-display {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.litres-value,
+.amount-value {
+  font-size: 48px;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.litres-label,
+.amount-label {
+  font-size: 18px;
+  color: #666;
+}
+
+.pump-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.pump-controls button {
+  padding: 16px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.btn-authorize {
+  background: #667eea;
+  color: white;
+}
+
+.btn-authorize:hover {
+  background: #5568d3;
+}
+
+.btn-start {
+  background: #2e7d32;
+  color: white;
+}
+
+.btn-start:hover {
+  background: #1b5e20;
+}
+
+.btn-stop {
+  background: #c62828;
+  color: white;
+}
+
+.btn-stop:hover {
+  background: #b71c1c;
+}
+
+.btn-payment {
+  background: #1976d2;
+  color: white;
+}
+
+.btn-payment:hover {
+  background: #1565c0;
+}
+
+.btn-reset {
+  background: #666;
+  color: white;
+}
+
+.btn-reset:hover {
+  background: #555;
+}
+

@@ -1,0 +1,172 @@
+.receipt-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.receipt-modal-content {
+  background: white;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.receipt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.receipt-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.receipt-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-print {
+  background: #667eea;
+  color: white;
+}
+
+.btn-print:hover {
+  background: #5568d3;
+}
+
+.btn-close {
+  background: #e0e0e0;
+  color: #666;
+}
+
+.btn-close:hover {
+  background: #d0d0d0;
+}
+
+.receipt-content {
+  padding: 20px;
+  font-family: 'Courier New', monospace;
+}
+
+.receipt-station {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.receipt-station h3 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.receipt-station p {
+  margin: 4px 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.receipt-divider {
+  border-top: 1px dashed #ccc;
+  margin: 16px 0;
+}
+
+.receipt-details,
+.receipt-items,
+.receipt-totals,
+.receipt-payment {
+  margin-bottom: 16px;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.receipt-row.total {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 2px solid #000;
+}
+
+.receipt-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.item-amount {
+  font-weight: bold;
+}
+
+.status-approved {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: #f57c00;
+  font-weight: bold;
+}
+
+.receipt-offline-notice {
+  background: #fff3e0;
+  border: 2px solid #f57c00;
+  padding: 12px;
+  margin: 16px 0;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.receipt-offline-notice p {
+  margin: 0;
+  color: #f57c00;
+  font-weight: bold;
+}
+
+.receipt-footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #666;
+}
+
+@media print {
+  .receipt-modal {
+    position: static;
+    background: white;
+  }
+  
+  .receipt-header {
+    display: none;
+  }
+  
+  .receipt-modal-content {
+    box-shadow: none;
+    max-width: 100%;
+  }
+}
+
